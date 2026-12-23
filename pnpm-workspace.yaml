@@ -79,3 +79,6 @@ overrides:
 
 patchedDependencies:
   llama.rn@0.12.9: patches/llama.rn@0.12.9.patch
+permissions:
+  expo-sqlite:
+    skills: false
