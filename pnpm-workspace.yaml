@@ -76,6 +76,10 @@ overrides:
   # CVE-2026-145164, CVE-2026-145165: no 3.x fix. css-select 5's default adapter breaks
   # with v4; react-native-svg and svgo both pass their own. Drop once they use css-select 7+.
   domutils: 4.1.2
+  # High-severity DoS, fixed only in 8.x; reaches us through jsdom (tests only).
+  parse5: 8.1.1
+  # Auto-installed peer; without a pin pnpm picks the next React Native minor. Keep equal to react-native.
+  "@react-native/metro-config": 0.88.2
 
 patchedDependencies:
   llama.rn@0.12.9: patches/llama.rn@0.12.9.patch
